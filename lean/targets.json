@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "cb5b7683381a6f7c318dea8f5763e4edd7acafd82a0089ac46798c39bbf6a0f2",
-      "source": {
-        "revision": "334898f9962aa3cb41b16c046b2ac70f5d852f34",
-        "path": "README.md",
-        "sha256": "f5c900c4c700132daff65962f181cd4f4958de3cd0aaa6eee024efaa5af8e8ae",
-        "authors": [
-          "Weiming Kong"
-        ],
-        "locator": "Section 3 Quantitative inclusion-exclusion, page 3, proof of Lemma 2, two-sided display after the word Also",
-        "prior_credit": "Weiming Kong states this elementary bound in the cited preprint and derives it from a product formula. The preprint discloses the use of AI research agents and has not been peer reviewed."
-      },
       "reading": {
         "en": {
           "statement": "For all integers $n\\ge1$ and $r\\ge0$, $$0\\le\\frac{1}{r!}-\\binom{n-1}{r}n^{-r}\\le\\frac{r(r+1)}{2n\\,r!}.$$",
@@ -35,7 +23,43 @@
           "title": "缩放二项式系数与阶乘倒数的比较",
           "value": "这一估计定量刻画了访问次数的二项矩与泊松变量的矩之间的差距。它是一条简短而独立的不等式，引理 2 的形式化证明需要原样使用。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At r equal to zero both sides of the difference equal one and the bounds are equalities. When r is at least the order the binomial coefficient vanishes and the upper bound holds because r times r plus one is at least twice the order. The order must be positive for the division.",
+        "correspondence": {
+          "conclusion": "The reciprocal factorial minus the scaled binomial coefficient is nonnegative and at most r times r plus one over twice the order times the factorial.",
+          "correspondence": "The binomial coefficient is the natural number coefficient cast to the reals, with the order minus one computed in the natural numbers for a positive order. The two printed inequalities are stated as a conjunction.",
+          "definitions": "The scaled binomial coefficient is the number of ways to choose r elements from the order minus one, divided by the order to the power r.",
+          "hypotheses": "The order is a positive integer and r is any nonnegative integer.",
+          "reviewer": "site-review-IBtoiqs18XmpprT19Di-qEO937UH-TII1FaDvrvUerQ",
+          "scope": "Only the two sided display. Its use in summing the error terms of Lemma 2 is part of that lemma.",
+          "source_statement": "For all integers $n\\ge1$ and $r\\ge0$, $$0\\le\\frac{1}{r!}-\\binom{n-1}{r}n^{-r}\\le\\frac{r(r+1)}{2n\\,r!}.$$"
+        },
+        "dependencies": "Mathlib binomial coefficients, factorials and real arithmetic.",
+        "domains": "Natural numbers for the order and r, with the inequality stated in the reals.",
+        "evidence": {
+          "audit_sha256": "d3ca54997bd397d34d4de35e1982312da22e2d12dd3646ce45682ea4720e1dd2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "763ce8cd86778774f5baa3b62b1b061a3936f9e41f50df213e5eae28dd8683c0"
+        },
+        "nonvacuity": "For order three and r equal to two the difference is one half minus one ninth, which lies between zero and one half.",
+        "preparer": "site-publication-334898f9962aa3cb41b16c046b2ac70f5d852f34",
+        "reviewer": "site-review-IBtoiqs18XmpprT19Di-qEO937UH-TII1FaDvrvUerQ",
+        "source_sha256": "f5c900c4c700132daff65962f181cd4f4958de3cd0aaa6eee024efaa5af8e8ae",
+        "target_digest": "cb5b7683381a6f7c318dea8f5763e4edd7acafd82a0089ac46798c39bbf6a0f2"
+      },
+      "source": {
+        "authors": [
+          "Weiming Kong"
+        ],
+        "locator": "Section 3 Quantitative inclusion-exclusion, page 3, proof of Lemma 2, two-sided display after the word Also",
+        "path": "README.md",
+        "prior_credit": "Weiming Kong states this elementary bound in the cited preprint and derives it from a product formula. The preprint discloses the use of AI research agents and has not been peer reviewed.",
+        "revision": "334898f9962aa3cb41b16c046b2ac70f5d852f34",
+        "sha256": "f5c900c4c700132daff65962f181cd4f4958de3cd0aaa6eee024efaa5af8e8ae"
+      },
+      "state": "ready",
+      "target_digest": "cb5b7683381a6f7c318dea8f5763e4edd7acafd82a0089ac46798c39bbf6a0f2"
     }
   }
 }
