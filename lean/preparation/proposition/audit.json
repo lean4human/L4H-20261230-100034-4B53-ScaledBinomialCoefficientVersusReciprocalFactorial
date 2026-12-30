@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At rank zero the difference is zero. At order two and rank one the difference is one half and attains the upper bound.",
+      "clause": "lower",
+      "conclusion": "The binomial term is at most the reciprocal factorial, so the difference is never negative.",
+      "definitions": "For ranks below the order the normalized binomial term is the reciprocal factorial times a product of factors in the closed unit interval.",
+      "dependencies": "When rank is below order, the product of the factors lies between zero and one and its deficit is bounded by the sum of factor deficits. Beyond that range use the zero binomial coefficient directly.",
+      "hypotheses": "The order is a positive natural, so there is no zero real denominator. The rank is any natural, and the natural binomial coefficient vanishes above its range.",
+      "nonvacuity": "Order two and rank one is a nonzero equality case for the upper bound. Rank at least the order gives an out-of-range binomial value of zero.",
+      "quantifiers": "The nonnegativity direction covers all positive orders and all ranks including zero.",
+      "scope_and_credit": "Kong states this estimate in the proof of Lemma 2. Its denominator weights give the summable comparison for the main terms.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At rank zero the difference is zero. At order two and rank one the difference is one half and attains the upper bound.",
+      "clause": "upper",
+      "conclusion": "If the rank is below the order, summing factor deficits suffices. For larger ranks the quadratic coefficient divided by twice the order is at least one.",
+      "definitions": "The numerator of the bound uses the sum of the first rank many positive indices after division by the order.",
+      "dependencies": "When rank is below order, the product of the factors lies between zero and one and its deficit is bounded by the sum of factor deficits. Beyond that range use the zero binomial coefficient directly.",
+      "hypotheses": "The order is a positive natural, so there is no zero real denominator. The rank is any natural, and the natural binomial coefficient vanishes above its range.",
+      "nonvacuity": "Order two and rank one is a nonzero equality case for the upper bound. Rank at least the order gives an out-of-range binomial value of zero.",
+      "quantifiers": "For every permitted order and rank an explicit quantitative upper bound is required.",
+      "scope_and_credit": "Kong states this estimate in the proof of Lemma 2. Its denominator weights give the summable comparison for the main terms.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At rank zero the difference is zero. At order two and rank one the difference is one half and attains the upper bound.",
+      "clause": "zero",
+      "conclusion": "Both sides of the deficit bound are zero at rank zero, exactly as stated below the display.",
+      "definitions": "The factorial and power at rank zero are both one, and the binomial coefficient in the zeroth column is one.",
+      "dependencies": "When rank is below order, the product of the factors lies between zero and one and its deficit is bounded by the sum of factor deficits. Beyond that range use the zero binomial coefficient directly.",
+      "hypotheses": "The order is a positive natural, so there is no zero real denominator. The rank is any natural, and the natural binomial coefficient vanishes above its range.",
+      "nonvacuity": "Order two and rank one is a nonzero equality case for the upper bound. Rank at least the order gives an out-of-range binomial value of zero.",
+      "quantifiers": "Natural rank includes zero at every positive order, so no added nonzero-rank premise is present.",
+      "scope_and_credit": "Kong states this estimate in the proof of Lemma 2. Its denominator weights give the summable comparison for the main terms.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "763ce8cd86778774f5baa3b62b1b061a3936f9e41f50df213e5eae28dd8683c0",
+  "repository": "lean4human/L4H-20261230-100034-4B53-ScaledBinomialCoefficientVersusReciprocalFactorial",
+  "reviewer_operation": "site-review-IBtoiqs18XmpprT19Di-qEO937UH-TII1FaDvrvUerQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The displayed two-sided comparison after equation four uses the normalized binomial coefficient and supplies a separate rank-zero exactness sentence. The Lean statement uses the same two directions and includes all positive orders and all nonnegative ranks.",
+  "source_digest": "f5c900c4c700132daff65962f181cd4f4958de3cd0aaa6eee024efaa5af8e8ae",
+  "target_id": "proposition"
+}

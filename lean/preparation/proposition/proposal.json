@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "0 \\le \\frac{1}{r!} - \\binom{n - 1}{r} n^{-r}",
+      "id": "lower",
+      "lean_fragment": "0 ≤ 1 / (Nat.factorial r : ℝ) - (Nat.choose (n - 1) r : ℝ) / (n : ℝ) ^ r ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\le \\frac{r(r + 1)}{2n\\, r!}",
+      "id": "upper",
+      "lean_fragment": "(r : ℝ) * ((r : ℝ) + 1) / (2 * (n : ℝ) * (Nat.factorial r : ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "At order zero the formula is exact",
+      "id": "zero",
+      "lean_fragment": "∀ n r : ℕ, 1 ≤ n →",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-334898f9962aa3cb41b16c046b2ac70f5d852f34",
+  "reading": {
+    "en": {
+      "contribution": "The bound quantifies how close the binomial moments of the visit count are to the moments of a Poisson variable. It is a short standalone inequality that a formal proof of Lemma 2 needs as stated.",
+      "credit": "Weiming Kong states this elementary bound in the cited preprint and derives it from a product formula. The preprint discloses the use of AI research agents and has not been peer reviewed.",
+      "motivation": "How much smaller is a binomial coefficient divided by a matching power than the reciprocal of a factorial?",
+      "statement": "For all integers $n\\ge1$ and $r\\ge0$, $$0\\le\\frac{1}{r!}-\\binom{n-1}{r}n^{-r}\\le\\frac{r(r+1)}{2n\\,r!}.$$",
+      "title": "Comparing a scaled binomial coefficient with the reciprocal factorial"
+    },
+    "zh": {
+      "contribution": "这一估计定量刻画了访问次数的二项矩与泊松变量的矩之间的差距。它是一条简短而独立的不等式，引理 2 的形式化证明需要原样使用。",
+      "credit": "Weiming Kong 在所引预印本中写出这一初等估计，并由乘积公式推出。预印本声明使用了 AI 研究代理，尚未经同行评议。",
+      "motivation": "二项式系数除以相应的幂之后，比阶乘的倒数小多少？",
+      "statement": "对所有整数 $n\\ge1$ 与 $r\\ge0$，$$0\\le\\frac{1}{r!}-\\binom{n-1}{r}n^{-r}\\le\\frac{r(r+1)}{2n\\,r!}.$$",
+      "title": "缩放二项式系数与阶乘倒数的比较"
+    }
+  },
+  "repository": "lean4human/L4H-20261230-100034-4B53-ScaledBinomialCoefficientVersusReciprocalFactorial",
+  "review_scope": {
+    "boundary_cases": "At r equal to zero both sides of the difference equal one and the bounds are equalities. When r is at least the order the binomial coefficient vanishes and the upper bound holds because r times r plus one is at least twice the order. The order must be positive for the division.",
+    "correspondence": {
+      "conclusion": "The reciprocal factorial minus the scaled binomial coefficient is nonnegative and at most r times r plus one over twice the order times the factorial.",
+      "correspondence": "The binomial coefficient is the natural number coefficient cast to the reals, with the order minus one computed in the natural numbers for a positive order. The two printed inequalities are stated as a conjunction.",
+      "definitions": "The scaled binomial coefficient is the number of ways to choose r elements from the order minus one, divided by the order to the power r.",
+      "hypotheses": "The order is a positive integer and r is any nonnegative integer.",
+      "reviewer": "site-review-IBtoiqs18XmpprT19Di-qEO937UH-TII1FaDvrvUerQ",
+      "scope": "Only the two sided display. Its use in summing the error terms of Lemma 2 is part of that lemma.",
+      "source_statement": "For all integers $n\\ge1$ and $r\\ge0$, $$0\\le\\frac{1}{r!}-\\binom{n-1}{r}n^{-r}\\le\\frac{r(r+1)}{2n\\,r!}.$$"
+    },
+    "dependencies": "Mathlib binomial coefficients, factorials and real arithmetic.",
+    "domains": "Natural numbers for the order and r, with the inequality stated in the reals.",
+    "nonvacuity": "For order three and r equal to two the difference is one half minus one ninth, which lies between zero and one half.",
+    "preparer": "site-publication-334898f9962aa3cb41b16c046b2ac70f5d852f34",
+    "reviewer": "site-review-IBtoiqs18XmpprT19Di-qEO937UH-TII1FaDvrvUerQ",
+    "source_sha256": "f5c900c4c700132daff65962f181cd4f4958de3cd0aaa6eee024efaa5af8e8ae",
+    "target_digest": "cb5b7683381a6f7c318dea8f5763e4edd7acafd82a0089ac46798c39bbf6a0f2"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Weiming Kong"
+    ],
+    "locator": "Section 3 Quantitative inclusion-exclusion, page 3, proof of Lemma 2, two-sided display after the word Also",
+    "path": "README.md",
+    "prior_credit": "Weiming Kong states this elementary bound in the cited preprint and derives it from a product formula. The preprint discloses the use of AI research agents and has not been peer reviewed.",
+    "revision": "334898f9962aa3cb41b16c046b2ac70f5d852f34",
+    "sha256": "f5c900c4c700132daff65962f181cd4f4958de3cd0aaa6eee024efaa5af8e8ae"
+  },
+  "source_digest": "f5c900c4c700132daff65962f181cd4f4958de3cd0aaa6eee024efaa5af8e8ae",
+  "sources": {
+    "README.md": {
+      "sha256": "f5c900c4c700132daff65962f181cd4f4958de3cd0aaa6eee024efaa5af8e8ae"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped BigOperators\n\ndef wishpool_target_prop : Prop :=\n  ∀ n r : ℕ, 1 ≤ n →\n    0 ≤ 1 / (Nat.factorial r : ℝ) - (Nat.choose (n - 1) r : ℝ) / (n : ℝ) ^ r ∧\n    1 / (Nat.factorial r : ℝ) - (Nat.choose (n - 1) r : ℝ) / (n : ℝ) ^ r ≤\n      (r : ℝ) * ((r : ℝ) + 1) / (2 * (n : ℝ) * (Nat.factorial r : ℝ))\n",
+    "state": "preparing",
+    "target_digest": "cb5b7683381a6f7c318dea8f5763e4edd7acafd82a0089ac46798c39bbf6a0f2"
+  },
+  "target_id": "proposition"
+}
