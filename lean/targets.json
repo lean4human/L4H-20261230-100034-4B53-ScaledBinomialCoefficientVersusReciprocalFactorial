@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261230-100034-4B53-ScaledBinomialCoefficientVersusReciprocalFactorial",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "cb5b7683381a6f7c318dea8f5763e4edd7acafd82a0089ac46798c39bbf6a0f2",
+      "source": {
+        "revision": "334898f9962aa3cb41b16c046b2ac70f5d852f34",
+        "path": "README.md",
+        "sha256": "f5c900c4c700132daff65962f181cd4f4958de3cd0aaa6eee024efaa5af8e8ae",
+        "authors": [
+          "Weiming Kong"
+        ],
+        "locator": "Section 3 Quantitative inclusion-exclusion, page 3, proof of Lemma 2, two-sided display after the word Also",
+        "prior_credit": "Weiming Kong states this elementary bound in the cited preprint and derives it from a product formula. The preprint discloses the use of AI research agents and has not been peer reviewed."
+      },
+      "reading": {
+        "en": {
+          "statement": "For all integers $n\\ge1$ and $r\\ge0$, $$0\\le\\frac{1}{r!}-\\binom{n-1}{r}n^{-r}\\le\\frac{r(r+1)}{2n\\,r!}.$$",
+          "title": "Comparing a scaled binomial coefficient with the reciprocal factorial",
+          "value": "The bound quantifies how close the binomial moments of the visit count are to the moments of a Poisson variable. It is a short standalone inequality that a formal proof of Lemma 2 needs as stated."
+        },
+        "zh": {
+          "statement": "对所有整数 $n\\ge1$ 与 $r\\ge0$，$$0\\le\\frac{1}{r!}-\\binom{n-1}{r}n^{-r}\\le\\frac{r(r+1)}{2n\\,r!}.$$",
+          "title": "缩放二项式系数与阶乘倒数的比较",
+          "value": "这一估计定量刻画了访问次数的二项矩与泊松变量的矩之间的差距。它是一条简短而独立的不等式，引理 2 的形式化证明需要原样使用。"
+        }
+      }
+    }
+  }
 }
